@@ -7,8 +7,18 @@ const Hero = () => {
   useGSAP(() => {
     gsap.fromTo(
       '.hero-text h1',
-      { y: 50, opacity: 0 },
-      { y: 0, opacity: 1, stagger: 0.2, duration: 1, ease: 'power2.inOut' }
+      { y: 40, opacity: 0 },
+      { y: 0, opacity: 1, stagger: 0.15, duration: 1.2, ease: 'power4.out' }
+    );
+    gsap.fromTo(
+      '#hero p',
+      { y: 20, opacity: 0 },
+      { y: 0, opacity: 1, duration: 1.0, delay: 0.5, ease: 'power3.out' }
+    );
+    gsap.fromTo(
+      '#hero #button',
+      { y: 20, opacity: 0 },
+      { y: 0, opacity: 1, duration: 1.0, delay: 0.7, ease: 'power3.out' }
     );
   });
 

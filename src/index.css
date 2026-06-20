@@ -333,36 +333,54 @@ section {
   transition: all cubic-bezier(0.71, 0.03, 0.34, 1);
 }
 
+.timeline-card,
+.expText,
+.feature-card {
+  will-change: transform, opacity;
+}
+
 .wrapper {
   display: flex;
   flex-direction: column;
-  animation: wordSlider 21s infinite cubic-bezier(0.9, 0.01, 0.3, 0.99);
+  will-change: transform;
+  animation: wordSlider 24s infinite;
 }
 
 @keyframes wordSlider {
-  0% {
-    transform: translateY(0.5%);
+  0%,
+  8% {
+    transform: translateY(0);
   }
-  12.5% {
+  12.5%,
+  20.5% {
     transform: translateY(-12.5%);
   }
-  25% {
+  25%,
+  33% {
     transform: translateY(-25%);
   }
-  37.5% {
+  37.5%,
+  45.5% {
     transform: translateY(-37.5%);
   }
-  50% {
+  50%,
+  58% {
     transform: translateY(-50%);
   }
-  62.5% {
+  62.5%,
+  70.5% {
     transform: translateY(-62.5%);
   }
-  75% {
+  75%,
+  83% {
     transform: translateY(-75%);
   }
-  87.5% {
+  87.5%,
+  95.5% {
     transform: translateY(-87.5%);
+  }
+  100% {
+    transform: translateY(-100%);
   }
 }
 

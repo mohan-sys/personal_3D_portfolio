@@ -16,8 +16,8 @@ import { Analytics } from "@vercel/analytics/react"
 
 const App = () => {
   return (
-    <> 
-      <Analytics />
+    <>
+      {import.meta.env.PROD && <Analytics />}
         <NavBar />
         <Hero />
         <AboutMe />

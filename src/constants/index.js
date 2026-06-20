@@ -30,10 +30,10 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
+  { value: 3, suffix: "+", label: "Years of Experience" },
+  { value: 5, suffix: "+", label: "Projects Completed" },
+  { value: 20, suffix: "+", label: "Technologies Used" },
+  { value: 2, suffix: "", label: "Cloud Certifications" },
 ];
 
 const logoIconsList = [
@@ -174,39 +174,50 @@ const techStackIcons = [
 
 const expCards = [
   {
-    techStacks: ["Python", "SQL", "Apache Spark", "GCP"],
-    
+    techStacks: ["Customer Service", "Regulated Finance", "Data Handling"],
+    logoPath: "/images/logo4.jpeg",
+    title: "Customer Service Advisor",
+    company: "TP (client: Lloyds Banking Group)",
+    date: "February 2026 – Present",
+    responsibilities: [
+      "Communicate complex financial information clearly to non-technical customers in a regulated banking environment, working to strict data-handling standards.",
+      "Consistently meet quality and resolution KPIs while resolving complex customer issues calmly under pressure.",
+      "Interim role alongside continued software engineering project work and active job search.",
+    ],
+  },
+  {
+    techStacks: ["Python", "GCP", "BigQuery", "Apache Airflow"],
     logoPath: "/images/logo1.png",
     title: "Data Engineering Intern",
-    date: "September 2025 - October 2025",
+    company: "StoryPointsAI",
+    date: "September 2025 – October 2025",
     responsibilities: [
-      "Processed 300K+ daily records by developing backend ETL pipelines using Python and GCP services, improving system data availability.",
-      "Reduced query response latency by 35% by optimising BigQuery patterns and transforming 150K+ transaction records.",
-      "Ensured 100% validation compliance by designing schema, null/duplicate, and referential checks before ingestion.",
+      "Built and maintained Python and GCP ETL pipelines processing around 300K daily records, improving ingestion reliability and reducing data-availability issues in production.",
+      "Reduced BigQuery query latency by roughly 35% on high-volume transaction data by restructuring partition strategies and removing redundant JOIN operations.",
+      "Strengthened data quality across the ingestion pipeline by adding automated schema, null/duplicate, and referential-integrity checks before load.",
     ],
   },
   {
-    techStacks: ["React", "Node.js", "REST APIs", "Jira"],
-    imgPath: "/images/exp2.png",
+    techStacks: ["React", "Java", "Selenium", "Jira", "Node.js"],
     logoPath: "/images/logo2.png",
     title: "Software Developer Intern",
-    date: "February 2023 - July 2023",
+    company: "ADP",
+    date: "February 2023 – July 2023",
     responsibilities: [
-      "Improved UI responsiveness by 30% across HR software modules through optimized React state management and lazy loading.",
-      "Resolved 100+ client issues via Jira, cutting resolution time by 25% and raising satisfaction to 95%.",
-      "Built scalable payroll solutions with React, Node.js, and RESTful APIs, reducing onboarding time for enterprise clients by 20%",
+      "Cut load times by 30% across 10+ enterprise HR modules by refactoring React state management and batching backend API calls, reducing user-reported performance complaints.",
+      "Built and maintained automated UI and regression tests in Selenium with Java, improving test coverage and catching defects earlier in the release cycle.",
+      "Slashed client issue-resolution time by 25% by triaging and resolving 50+ production defects through Jira.",
     ],
   },
   {
-    techStacks: ["OOP","Node.js", "Express.js", "Git"],
-    imgPath: "/images/exp3.png",
+    techStacks: ["Java", "Spring Boot", "Git", "CI/CD"],
     logoPath: "/images/logo3.png",
     title: "Software Developer Intern",
-    date: "April 2022 - May 2022",
+    company: "Zoho",
+    date: "April 2022 – May 2022",
     responsibilities: [
-      "Reduced crash rates by 15% by fixing 50+ critical issues, ensuring 99% uptime during peak traffic.",
-      "Streamlined Git collaboration across teams, cutting merge conflicts by 40% and enabling smooth integrations.",
-      "Built RESTful APIs with Node.js and Express.js, accelerating feature rollout and improving client onboarding.",
+      "Reduced application crash rates by 15% by resolving 50+ backend defects in Java/Spring Boot production services.",
+      "Improved deployment efficiency by 40% via Git-based version control and CI workflows, streamlining release processes across the team.",
     ],
   },
 ];
@@ -214,22 +225,23 @@ const expCards = [
 export const eduCards = [
   {
     university: "University of Strathclyde",
-    degree: "MSc. in Advanced Computer Science",
-    date: "Jauary 2024 - Janurary 2025",
-    grade: "First Class with Distinction",
+    degree: "MSc. Advanced Computer Science",
+    date: "January 2024 – January 2025 (graduated March 2025)",
+    grade: "Distinction",
     logoPath: "/images/logos/uni-strathclyde.jpeg",
     coursework: [
-      "Distributed Information System",
+      "Machine Learning for Data Analytics",
+      "Deep Learning Theory and Practice",
+      "Distributed Information Systems",
+      "Mobile Software and Applications",
       "Designing Usable Systems",
-      "Deep Neural Network",
-      "Machine Learning",
     ],
   },
   {
     university: "Anna University, St. Joseph's College of Engineering",
-    degree: "B.E. in Computer Science and Engineering",
-    date: "August 2019 - May 2023",
-    grade: "First Class",
+    degree: "BEng Computer Science and Engineering",
+    date: "August 2019 – March 2023",
+    grade: "First Class Honours",
     logoPath: "/images/logos/anna-university.jpg",
     coursework: [
       "Data Structures & Algorithms",
@@ -238,7 +250,6 @@ export const eduCards = [
       "Cloud Computing",
     ],
   },
-  
 ];
 
 const expLogos = [
@@ -316,99 +327,96 @@ const socialImgs = [
   },
 ];
 
-// constants/index.js
-
 const SKILL_TABS = [
   {
     key: "languages",
-    title: "Languages & Core Technologies",
-    items: [
-      "Python",
-      "Java",
-      "JavaScript",
-      "SQL",
-      "Kotlin",
-      "REST API",
-    ],
+    title: "Languages",
+    items: ["Java", "Python", "JavaScript", "TypeScript", "SQL", "Bash"],
   },
   {
-    key: "frameworks",
-    title: "Frameworks & Libraries",
+    key: "backend",
+    title: "Backend & Databases",
     items: [
-      "React.js",
-      "Node.js",
       "Spring Boot",
-      "Apache Spark",
+      "Node.js",
       "Express.js",
-      "JUnit 5",
-      "Apache Airflow",
+      "REST APIs",
+      "JWT Auth",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "DynamoDB",
     ],
   },
   {
     key: "cloud",
-    title: "Cloud & DevOps Tools",
+    title: "Cloud & DevOps",
     items: [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Terraform",
       "Docker",
       "Kubernetes",
-      "AWS",
-      "GCP",
-      "Git",
+      "Helm",
+      "GitHub Actions",
       "CI/CD",
-      "Jira",
-      "Kafka",
+      "Linux",
     ],
   },
   {
-    key: "databases",
-    title: "Databases & Data Engineering Practices",
+    key: "testing",
+    title: "Testing & Observability",
     items: [
-      "MySQL",
-      "MongoDB",
-      "BigQuery",
-      "RESTful API Design",
-      "Agile/Scrum",
-      "Test-Driven Development",
-      "ETL Pipelines",
+      "Selenium",
+      "Prometheus",
+      "Grafana",
+      "CloudWatch",
+      "JUnit 5",
+      "Agile / Scrum",
     ],
   },
 ];
 
 const SKILL_ICONS = {
   // Languages
-  Python: "/images/logos/python.svg",
   Java: "/images/logos/java.png",
+  Python: "/images/logos/python.svg",
   JavaScript: "/images/logos/javascript.png",
+  TypeScript: "/images/logos/typescript.png",
   SQL: "/images/logos/sql.png",
-  Kotlin: "/images/logos/kotlin.png",
-  "REST API": "/images/logos/api.png",
+  Bash: "/images/logos/bash.png",
 
-  // Frameworks
-  "React.js": "/images/logos/react.png",
-  "Node.js": "/images/logos/node.png",
+  // Backend & Databases
   "Spring Boot": "/images/logos/spring-boot.png",
-  "Apache Spark": "/images/logos/spark.png",
+  "Node.js": "/images/logos/node.png",
   "Express.js": "/images/logos/express.png",
-  "JUnit 5": "/images/logos/junit.png",
-  "Apache Airflow": "/images/logos/airflow.png",
+  "REST APIs": "/images/logos/api.png",
+  "JWT Auth": "/images/logos/jwt.png",
+  PostgreSQL: "/images/logos/postgresql.png",
+  MongoDB: "/images/logos/mongodb.png",
+  Redis: "/images/logos/redis.png",
+  DynamoDB: "/images/logos/dynamodb.png",
 
   // Cloud & DevOps
+  AWS: "/images/logos/aws.png",
+  Azure: "/images/logos/azure.png",
+  GCP: "/images/logos/google-cloud.png",
+  Terraform: "/images/logos/terraform.png",
   Docker: "/images/logos/docker.png",
   Kubernetes: "/images/logos/kubernetes.png",
-  AWS: "/images/logos/aws.png",
-  GCP: "/images/logos/google-cloud.png",
-  Git: "/images/logos/git.svg",
+  Helm: "/images/logos/helm.png",
+  "GitHub Actions": "/images/logos/github-actions.png",
   "CI/CD": "/images/logos/ci-cd.png",
-  Jira: "/images/logos/jira.png",
-  Kafka: "/images/logos/kafka.png",
+  Linux: "/images/logos/linux.png",
 
-  // Databases & Practices
-  MySQL: "/images/logos/mysql.png",
-  MongoDB: "/images/logos/mongodb.png",
-  BigQuery: "/images/logos/bigquery.png",
-  "RESTful API Design": "/images/logos/api.png",
-  "Agile/Scrum": "/images/logos/agile.png",
-  "Test-Driven Development": "/images/logos/tdd.png",
-  "ETL Pipelines": "/images/logos/etl.png",
+  // Testing & Observability
+  Selenium: "/images/logos/selenium.png",
+  Prometheus: "/images/logos/prometheus.png",
+  Grafana: "/images/logos/grafana.png",
+  CloudWatch: "/images/logos/cloudwatch.png",
+  "JUnit 5": "/images/logos/junit.png",
+  "Agile / Scrum": "/images/logos/agile.png",
 };
 
 

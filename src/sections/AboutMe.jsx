@@ -11,19 +11,36 @@ const AboutMe = ({ sectionRef }) => {
         <h2 className="text-4xl md:text-5xl font-semibold mb-6 text-white">About Me</h2>
 
         <p className="about-text text-white/80 md:text-xl leading-relaxed mb-6">
-          Hi, I’m Mohan Raj Loganathan, a graduate software engineer focused on cloud development and currently seeking{" "}
-          <span className="font-semibold">entry level roles</span>. I build backend systems and{" "}
-          <span className="font-semibold">REST APIs</span> that are reliable, secure, and easy to maintain. I have completed
-          internships where I shipped features, debugged production issues, and improved performance in real world applications.
+          Hi, I'm Mohan Raj Loganathan, a Backend and Cloud Engineer with production experience delivering
+          serverless AWS platforms, ETL pipelines, and enterprise software in{" "}
+          <span className="font-semibold">Java, Spring Boot, and Python</span>. I hold an{" "}
+          <span className="font-semibold">MSc in Advanced Computer Science with Distinction</span> from the
+          University of Strathclyde and I'm currently seeking{" "}
+          <span className="font-semibold">backend and cloud engineering roles</span>.
         </p>
 
-        <p className="about-text text-white/80 md:text-xl leading-relaxed">
-          I’m focused on <span className="font-semibold">cloud native application development</span> and scalable system design.
-          I enjoy event driven architectures, working with managed services, and automating delivery with{" "}
-          <span className="font-semibold">CI/CD</span>. I have built projects using serverless patterns and data pipelines across{" "}
-          <span className="font-semibold">AWS and GCP</span>, and I’m currently preparing for the{" "}
-          <span className="font-semibold">AWS Developer Associate</span>.
+        <p className="about-text text-white/80 md:text-xl leading-relaxed mb-8">
+          I'm focused on <span className="font-semibold">cloud-native application development</span> and
+          scalable system design, covering event-driven architectures, serverless patterns, and CI/CD automation
+          across <span className="font-semibold">AWS and GCP</span>. I hold the{" "}
+          <span className="font-semibold">AWS Certified Developer Associate (DVA-C02)</span> certification and
+          I'm also a daily user of AI-assisted development tools, with the Terraform Associate and AWS
+          Solutions Architect Associate certifications in progress.
         </p>
+
+        <div className="flex flex-wrap gap-3">
+          <div className="inline-flex items-center gap-2 bg-[#1a1a2e] border border-[#FF9900]/40 rounded-full px-4 py-2">
+            <img
+              src="/images/logos/aws.png"
+              alt="AWS"
+              className="w-5 h-5 object-contain"
+            />
+            <span className="text-[#FF9900] text-sm font-semibold tracking-wide">
+              AWS Certified Developer Associate
+            </span>
+            <span className="text-white/40 text-xs font-mono">DVA-C02</span>
+          </div>
+        </div>
       </div>
     </section>
   );
