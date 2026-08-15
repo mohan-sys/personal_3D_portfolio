@@ -16,7 +16,7 @@ const Hero = () => {
       { y: 0, opacity: 1, duration: 1.0, delay: 0.5, ease: 'power3.out' }
     );
     gsap.fromTo(
-      '#hero #button',
+      '#hero .hero-buttons',
       { y: 20, opacity: 0 },
       { y: 0, opacity: 1, duration: 1.0, delay: 0.7, ease: 'power3.out' }
     );
@@ -58,26 +58,36 @@ const Hero = () => {
               Let's collaborate to bring your vision to life!
             </p>
 
-            <Button
-              className="md:w-80 md:h-16 w-60 h-12"
-              id="button"
-              text="See my work"
-              targetId="experience"
-            />
+            <div className="hero-buttons flex flex-col md:flex-row gap-4">
+              <Button
+                className="md:w-80 md:h-16 w-60 h-12"
+                id="button"
+                text="See my work"
+                targetId="experience"
+              />
+
+              <a
+                href="https://www.linkedin.com/in/mohanrajloganathan/"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="md:w-48 md:h-16 w-60 h-12 flex items-center justify-center gap-2 rounded-lg bg-white-50 text-black font-semibold text-sm md:text-base uppercase tracking-wide hover:bg-black-50 hover:text-white-50 transition-colors duration-300"
+              >
+                <img src="/images/linkedin.png" alt="" className="w-5 h-5 object-contain" />
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/mohan-sys/"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="md:w-48 md:h-16 w-60 h-12 flex items-center justify-center gap-2 rounded-lg bg-white-50 text-black font-semibold text-sm md:text-base uppercase tracking-wide hover:bg-black-50 hover:text-white-50 transition-colors duration-300"
+              >
+                <img src="/images/github.png" alt="" className="w-5 h-5 object-contain" />
+                GitHub
+              </a>
+            </div>
           </div>
         </header>
-
-      
-        {/* <figure>
-          <div className="hero-photo md:h-[80vh] h-[60vh] w-full flex items-center justify-center">
-            <img
-              src="/images/mohan.png"          
-              alt="Mohan portrait"
-              className="max-h-full object-cover rounded-2xl shadow-lg"
-              style={{ aspectRatio: '1 / 1' }}
-            />
-          </div>
-        </figure> */}
       </div>
     </section>
   );
