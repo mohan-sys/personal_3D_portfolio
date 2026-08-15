@@ -214,8 +214,8 @@ const AppShowcase = () => {
               src="/images/project3.png"
               alt="Multi-Tenant SaaS API Platform"
               description="Production-grade multi-tenant SaaS REST API with schema-per-tenant PostgreSQL isolation, JWT + API-key auth, Redis rate limiting, SQS usage tracking, and Kubernetes + Terraform on AWS."
-              github="https://github.com/mohan-sys"
-              githubDisabled={true}
+              github="https://github.com/mohan-sys/multi-tenant-saas"
+              githubDisabled={false}
             />
             <div className="text-content">
               <h2>Multi-Tenant SaaS API Platform</h2>
