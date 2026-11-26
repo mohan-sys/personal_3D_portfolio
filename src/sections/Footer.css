@@ -1,0 +1,124 @@
+/* Footer — Apple-style directory on the alt surface. All classes prefixed .footer- */
+
+.footer {
+  padding-block: 40px;
+}
+
+.footer-inner {
+  border-top: 1px solid var(--c-rule);
+  padding-top: 36px;
+}
+
+/* Row 1: identity on the left, link directory on the right */
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 36px 48px;
+}
+
+.footer-id {
+  min-width: 0;
+}
+
+.footer-name {
+  margin: 0;
+  font-weight: 600;
+  color: var(--c-fg);
+}
+
+.footer-role {
+  margin: 4px 0 0;
+}
+
+.footer-nav {
+  display: flex;
+  gap: clamp(40px, 7vw, 96px);
+}
+
+.footer-col {
+  min-width: 120px;
+}
+
+.footer-inner .footer-heading {
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: var(--c-fg);
+}
+
+.footer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-link {
+  display: inline-block;
+  padding-block: 5px;
+  color: var(--c-fg-2);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.footer-link:hover {
+  color: var(--c-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Row 2: legal line */
+.footer-rule {
+  margin: 28px 0 18px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 24px;
+}
+
+.footer-legal {
+  margin: 0;
+  color: var(--c-fg-2);
+}
+
+/* Keep the name and "All rights reserved." whole so narrow phones break cleanly between them */
+.footer-nowrap {
+  white-space: nowrap;
+}
+
+/* Phones: identity on its own line, the two columns share the width */
+@media (max-width: 733px) {
+  .footer-id {
+    flex-basis: 100%;
+  }
+
+  .footer-nav {
+    width: 100%;
+    gap: 32px;
+  }
+
+  .footer-col {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+/* Touch: every link is a 44px row */
+@media (hover: none) {
+  .footer-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 0;
+  }
+
+  .footer-inner .footer-heading {
+    margin-bottom: 2px;
+  }
+}

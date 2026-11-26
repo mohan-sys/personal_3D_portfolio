@@ -1,0 +1,214 @@
+/* Education section. Every class is prefixed .edu- */
+
+/* ---------- Logo plates ---------- */
+.edu-plate {
+  display: inline-grid;
+  place-items: center;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04);
+  flex: none;
+}
+
+.edu-plate--lg {
+  height: 56px;
+  min-width: 56px;
+  padding: 0 6px; /* 44px glyph + 12px = a square 56px plate */
+}
+
+.edu-plate--lg img {
+  height: 44px;
+  width: auto;
+  max-width: 96px;
+  object-fit: contain;
+}
+
+.edu-plate--sm {
+  width: 40px;
+  height: 40px;
+}
+
+.edu-plate--sm img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* ---------- Degrees ---------- */
+.edu-degrees {
+  list-style: none;
+  margin: clamp(40px, 5vw, 64px) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.edu-degree {
+  padding: 24px;
+  min-width: 0;
+}
+
+.edu-school {
+  margin: 22px 0 0;
+  color: var(--c-fg);
+}
+
+.edu-subtitle {
+  margin-top: 4px;
+  color: var(--c-fg-2);
+}
+
+.edu-degree-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 18px;
+}
+
+.edu-degree .edu-degree-name {
+  margin: 0;
+  font-weight: 500;
+  color: var(--c-fg);
+}
+
+.edu-meta {
+  margin-top: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Date ranges and exam codes never break mid-string. */
+.edu-nowrap {
+  white-space: nowrap;
+}
+
+.edu-modules-label {
+  margin-top: 28px;
+}
+
+.edu-modules {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--c-rule);
+}
+
+.edu-modules li {
+  padding-block: 11px;
+  border-bottom: 1px solid var(--c-rule);
+  color: var(--c-fg-2);
+}
+
+/* ---------- Certifications ---------- */
+.edu-sub {
+  margin-top: clamp(72px, 8vw, 112px);
+}
+
+.edu-sub .t-lede {
+  margin-top: 12px;
+  max-width: 560px;
+}
+
+.edu-certs {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.edu-cert {
+  padding: 24px;
+  min-width: 0;
+  border-radius: var(--r-card-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.edu-cert-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.edu-cert-name {
+  margin: 0;
+  font-weight: 600;
+  color: var(--c-fg);
+  text-wrap: balance;
+}
+
+.edu-cert-code {
+  margin-top: 4px;
+}
+
+/* ---------- Achievement ---------- */
+.edu-achievement {
+  margin-top: clamp(48px, 5vw, 72px);
+  padding: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.edu-ach-title {
+  margin: 10px 0 0;
+  color: var(--c-fg);
+}
+
+.edu-achievement .edu-ach-result {
+  margin-top: 10px;
+  font-weight: 500;
+  color: var(--c-accent);
+}
+
+.edu-ach-period {
+  margin-top: 8px;
+}
+
+.edu-ach-detail {
+  margin: 0;
+  color: var(--c-fg);
+  max-width: 560px;
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 768px) {
+  .edu-degree,
+  .edu-achievement {
+    padding: clamp(28px, 3vw, 40px);
+  }
+
+  .edu-cert {
+    padding: clamp(24px, 2vw, 28px);
+    min-height: 196px;
+  }
+
+  .edu-degrees,
+  .edu-certs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 1024px) {
+  .edu-certs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .edu-achievement {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 48px;
+    align-items: start;
+  }
+
+  /* Sits level with the title, not the eyebrow label above it. */
+  .edu-ach-detail {
+    padding-top: 30px;
+  }
+}

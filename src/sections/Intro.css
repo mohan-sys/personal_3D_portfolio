@@ -1,0 +1,98 @@
+/* Intro — "Hello." scroll-brightening paragraph + three facts.
+   Every class is prefixed .intro- (section-owned styles). */
+
+.intro-stack {
+  max-width: 1100px;
+}
+
+.intro-eyebrow {
+  margin: 0 0 clamp(18px, 2.2vw, 28px);
+}
+
+/* The statement. Sized between a headline and a display, set tight. */
+.intro-copy {
+  margin: 0;
+  font-size: clamp(28px, 4.4vw, 60px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  max-width: 1100px;
+  color: var(--c-fg);
+  text-wrap: pretty;
+}
+
+/* Each word starts as a ghost of ink and resolves as the reader scrolls.
+   Opacity 0.16 over white == rgba(29,29,31,0.16). */
+.intro-word {
+  opacity: 0.16;
+}
+
+.intro-word[data-resolved] {
+  opacity: 1;
+}
+
+/* The company name never breaks across a line. */
+.intro-nowrap {
+  white-space: nowrap;
+}
+
+.intro-accent {
+  color: var(--c-accent);
+}
+
+/* Facts: a hairline, then three quiet columns in the Apple "specs" idiom. */
+.intro-facts {
+  margin: clamp(56px, 6.5vw, 88px) 0 0;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(24px, 3vw, 48px);
+  border-top: 1px solid var(--c-rule);
+}
+
+.intro-fact {
+  padding-top: 28px;
+  min-width: 0;
+}
+
+.intro-fact dt {
+  margin: 0;
+}
+
+.intro-fact dd {
+  margin: 10px 0 0;
+  font-weight: 500;
+  color: var(--c-fg);
+  text-wrap: pretty;
+}
+
+@media (max-width: 734px) {
+  .intro-facts {
+    grid-template-columns: 1fr;
+    border-top: 0;
+  }
+
+  .intro-fact {
+    padding-block: 20px;
+    border-top: 1px solid var(--c-rule);
+  }
+
+  .intro-fact:last-child {
+    padding-bottom: 0;
+  }
+}
+
+/* Phones: the name may wrap like any other words. Holding it together at
+   28px leaves a two-word line and a hole; the accent colour ties the two
+   halves together across the break. */
+@media (max-width: 734px) {
+  .intro-nowrap {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-word {
+    opacity: 1;
+  }
+}

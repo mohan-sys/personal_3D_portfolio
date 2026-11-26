@@ -1,0 +1,87 @@
+/* Skills — Apple "tech specs" table on a dark surface. All classes prefixed .skills- */
+
+.skills-table {
+  margin: 0;
+  margin-top: clamp(40px, 5vw, 64px);
+  border-top: 1px solid var(--c-rule);
+}
+
+.skills-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 14px;
+  padding-block: 28px;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.skills-label {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--c-fg);
+}
+
+.skills-items {
+  margin: 0;
+  min-width: 0;
+}
+
+.skills-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--c-fg);
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .skills-chip:hover {
+    background: rgba(255, 255, 255, 0.14);
+  }
+}
+
+.skills-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  object-fit: contain;
+  margin-left: -2px;
+  opacity: 0.92;
+}
+
+.skills-note {
+  margin-top: 24px;
+  color: var(--c-fg-3);
+}
+
+@media (min-width: 768px) {
+  .skills-row {
+    grid-template-columns: 220px 1fr;
+    column-gap: 32px;
+    row-gap: 0;
+  }
+
+  /* Centre the label on the first line of chips (chip height ~33px, label line ~23px). */
+  .skills-label {
+    padding-top: 5px;
+  }
+}

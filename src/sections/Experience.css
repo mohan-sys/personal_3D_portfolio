@@ -1,0 +1,244 @@
+/* Experience section. Every class is prefixed .xp- */
+
+.xp-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 56px;
+}
+
+.xp-aside {
+  min-width: 0;
+}
+
+.xp-header .t-lede {
+  max-width: 560px;
+  text-wrap: pretty;
+}
+
+/* ---------- Index (desktop only) ---------- */
+.xp-index {
+  display: none;
+}
+
+.xp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* ---------- Card ---------- */
+.xp-card {
+  padding: 24px;
+  scroll-margin-top: calc(var(--nav-h) + 40px);
+}
+
+.xp-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.xp-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.xp-logo {
+  height: 32px;
+  width: auto;
+  border-radius: 8px;
+  flex: none;
+}
+
+.xp-monogram {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e8e8ed;
+  color: var(--c-fg);
+  font-size: 16px;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+  flex: none;
+  letter-spacing: 0;
+}
+
+.xp-company {
+  color: var(--c-fg);
+  margin: 0;
+}
+
+.xp-period {
+  color: var(--c-fg-2);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  flex-basis: 100%;
+}
+
+.xp-role-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 22px;
+}
+
+.xp-card .xp-role {
+  font-weight: 500;
+  color: var(--c-fg);
+  margin: 0;
+}
+
+.xp-location {
+  margin-top: 6px;
+}
+
+.xp-summary {
+  margin-top: 18px;
+  color: var(--c-fg);
+  max-width: 640px;
+  text-wrap: pretty;
+}
+
+/* Hairline rows span the card's content width so they tie the left-hand
+   copy to the right-aligned period; the text itself keeps a 640px measure. */
+.xp-bullets {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--c-rule);
+}
+
+.xp-bullets li {
+  padding-block: 12px;
+  border-bottom: 1px solid var(--c-rule);
+  color: var(--c-fg-2);
+}
+
+.xp-bullet-text {
+  display: block;
+  max-width: 640px;
+  text-wrap: pretty;
+}
+
+.xp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 600px) {
+  .xp-period {
+    flex-basis: auto;
+    margin-left: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .xp-grid {
+    row-gap: 64px;
+  }
+
+  .xp-card {
+    padding: clamp(28px, 3vw, 44px);
+  }
+}
+
+/* ---------- Desktop: sticky rail + stacked cards ---------- */
+@media (min-width: 1024px) {
+  .xp-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: start;
+  }
+
+  .xp-aside {
+    grid-column: span 4;
+    position: sticky;
+    top: calc(var(--nav-h) + 40px);
+    padding-right: clamp(16px, 2.5vw, 48px);
+  }
+
+  .xp-main {
+    grid-column: 5 / -1;
+  }
+
+  /* The headline lives in a 4-column rail, so it steps down one size
+     to keep the sticky block comfortably inside the viewport. */
+  .xp-aside .t-headline {
+    font-size: clamp(34px, 3.3vw, 48px);
+  }
+
+  .xp-index {
+    display: block;
+    position: relative;
+    margin: 44px 0 0;
+    padding: 0 0 0 20px;
+    border-left: 1px solid var(--c-rule);
+  }
+
+  .xp-index-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .xp-index-marker {
+    position: absolute;
+    left: -1px;
+    top: 0;
+    width: 2px;
+    height: 44px;
+    border-radius: 2px;
+    background: var(--c-fg);
+    transform: translateY(0);
+    transition:
+      transform var(--dur) var(--ease-apple),
+      height var(--dur) var(--ease-apple);
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  .xp-index-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    min-height: 44px;
+    padding: 7px 0;
+    margin: 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    color: var(--c-fg-3);
+    transition: color var(--dur) var(--ease-out);
+  }
+
+  .xp-index-btn:hover {
+    color: var(--c-fg-2);
+  }
+
+  .xp-index-item.is-active .xp-index-btn {
+    color: var(--c-fg);
+  }
+
+  .xp-index-name {
+    font-weight: 600;
+    color: inherit;
+  }
+
+  .xp-index-meta {
+    color: inherit;
+    opacity: 0.85;
+    font-variant-numeric: tabular-nums;
+  }
+}
